@@ -1,0 +1,64 @@
+.floatingButton {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    color: #ffffff;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+
+    box-shadow: 0 10px 30px rgba(15, 61, 33, 0.4);
+    transition: all 0.3s ease;
+
+    animation: slideUp 0.5s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
+
+.floatingButton:hover {
+    transform: translateX(-50%) translateY(-3px);
+    box-shadow: 0 15px 40px rgba(15, 61, 33, 0.5);
+    background: linear-gradient(135deg, #166534 0%, #22c55e 100%);
+}
+
+.buttonText {
+    white-space: nowrap;
+}
+
+.buttonIcon {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.floatingButton:hover .buttonIcon {
+    transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .floatingButton {
+        bottom: 1.5rem;
+        padding: 0.85rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}

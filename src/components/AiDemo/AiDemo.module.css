@@ -1,0 +1,500 @@
+.demoSection {
+    padding: 5rem 2rem;
+    background: #ffffff;
+}
+
+.demoContainer {
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Section Divider */
+.sectionDivider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.dividerIcon {
+    font-size: 3rem;
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    padding: 1rem;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(15, 61, 33, 0.3);
+}
+
+.demoTitle {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0a2e1a;
+    margin-bottom: 0.75rem;
+}
+
+.demoSubtitle {
+    font-size: 1.2rem;
+    color: #4a5568;
+    margin-bottom: 3rem;
+}
+
+/* Top Row - Side by Side */
+.topRow {
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.columnHeader {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+    color: #0a2e1a;
+    font-size: 1rem;
+}
+
+.customerAvatar,
+.aiAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.customerAvatar {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+}
+
+.aiAvatar {
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+}
+
+/* Horizontal Arrow */
+.horizontalArrow {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    color: #d1d5db;
+    transition: all 0.3s ease;
+    padding-top: 3rem;
+}
+
+.horizontalArrow.arrowActive {
+    color: #0f3d21;
+}
+
+/* Complaint Box */
+.complaintBox {
+    flex: 1;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: left;
+    border: 1px solid #e5e7eb;
+}
+
+.boxHeader {
+    background: #1a1a2e;
+    padding: 0.6rem 1rem;
+    display: flex;
+    gap: 0.4rem;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ff5f57;
+}
+
+.dot:nth-child(2) {
+    background: #febc2e;
+}
+
+.dot:nth-child(3) {
+    background: #28c840;
+}
+
+.complaintContent {
+    padding: 1.25rem;
+    min-height: 180px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.complaintLine {
+    margin-bottom: 0.4rem;
+    opacity: 0.9;
+}
+
+.newLine {
+    animation: fadeIn 0.4s ease;
+    color: #0a2e1a;
+    font-weight: 500;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cursor {
+    display: inline-block;
+    animation: blink 0.8s infinite;
+    color: #0f3d21;
+    font-weight: bold;
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+
+/* AI Box */
+.aiBox {
+    flex: 1;
+    background: linear-gradient(135deg, #061a0f 0%, #0a2e1a 100%);
+    border-radius: 12px;
+    padding: 1.25rem;
+    opacity: 0.4;
+    transition: all 0.4s ease;
+    min-height: 180px;
+    text-align: left;
+}
+
+.aiActive {
+    opacity: 1;
+    box-shadow: 0 12px 35px rgba(10, 46, 26, 0.4);
+}
+
+.aiBoxHeader {
+    color: #4ade80;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.waiting {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 120px;
+    color: rgba(255, 255, 255, 0.4);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.analyzing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1.5rem;
+    color: #ffffff;
+}
+
+.spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid rgba(74, 222, 128, 0.3);
+    border-top-color: #4ade80;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.summaryResult {
+    animation: fadeIn 0.4s ease;
+}
+
+.topicBox {
+    background: rgba(74, 222, 128, 0.15);
+    border: 1px solid rgba(74, 222, 128, 0.3);
+    border-radius: 8px;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.topicLabel {
+    color: #4ade80;
+    font-size: 0.75rem;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.topicValue {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.summaryList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.summaryList li {
+    color: #ffffff;
+    padding: 0.35rem 0;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+    font-size: 0.85rem;
+}
+
+.summaryList li.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Down Arrow */
+.downArrow {
+    font-size: 1.5rem;
+    color: #d1d5db;
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.downArrow.arrowActive {
+    color: #0f3d21;
+    animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+/* Employee Section */
+.employeeSection {
+    background: #f8fafc;
+    border-radius: 16px;
+    padding: 1.5rem;
+    opacity: 0.4;
+    transition: all 0.4s ease;
+    border: 2px dashed #d1d5db;
+}
+
+.employeeActive {
+    opacity: 1;
+    border-color: #0f3d21;
+    background: linear-gradient(to right, #f0f9f4, #f8fafc);
+}
+
+.employeeRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.employeeCard,
+.reportCard,
+.resolveCard {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: #ffffff;
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    min-width: 180px;
+}
+
+.employeeAvatar,
+.companyAvatar,
+.resolveAvatar {
+    font-size: 2rem;
+}
+
+.employeeInfo h4,
+.reportInfo h4,
+.resolveInfo h4 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #0a2e1a;
+    margin-bottom: 0.25rem;
+}
+
+.employeeStatus,
+.reportStatus,
+.resolveAction {
+    font-size: 0.8rem;
+    color: #166534;
+    font-weight: 500;
+}
+
+.employeeWaiting,
+.reportWaiting,
+.resolveWaiting {
+    font-size: 0.8rem;
+    color: #9ca3af;
+    font-style: italic;
+}
+
+.smallArrow {
+    font-size: 1.5rem;
+    color: #d1d5db;
+    transition: all 0.3s ease;
+}
+
+.smallArrow.arrowActive {
+    color: #0f3d21;
+}
+
+.reportCard.reportActive,
+.resolveCard.resolveActive {
+    border: 2px solid #4ade80;
+    background: linear-gradient(to right, #f0fdf4, #ffffff);
+}
+
+/* Scenario Indicator */
+.scenarioIndicator {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.scenarioDot {
+    width: 10px;
+    height: 10px;
+    background: #d1d5db;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.scenarioDot.activeDot {
+    background: #0f3d21;
+    transform: scale(1.3);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .topRow {
+        flex-direction: column;
+    }
+
+    .horizontalArrow {
+        transform: rotate(90deg);
+        padding-top: 0;
+        margin: 1rem 0;
+    }
+
+    .employeeRow {
+        flex-direction: column;
+    }
+
+    .smallArrow {
+        transform: rotate(90deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .demoTitle {
+        font-size: 2rem;
+    }
+
+    .demoSubtitle {
+        font-size: 1rem;
+    }
+
+    .complaintContent {
+        min-height: 160px;
+        font-size: 0.85rem;
+    }
+
+    .aiBox {
+        min-height: 160px;
+    }
+
+    .employeeCard,
+    .reportCard,
+    .resolveCard {
+        min-width: 160px;
+        padding: 0.75rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .demoSection {
+        padding: 3rem 1rem;
+    }
+
+    .dividerIcon {
+        font-size: 2.5rem;
+        padding: 0.75rem;
+    }
+
+    .demoTitle {
+        font-size: 1.5rem;
+    }
+
+    .columnHeader {
+        font-size: 0.9rem;
+    }
+
+    .customerAvatar,
+    .aiAvatar {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .complaintContent {
+        min-height: 140px;
+        padding: 1rem;
+    }
+
+    .employeeAvatar,
+    .companyAvatar,
+    .resolveAvatar {
+        font-size: 1.5rem;
+    }
+}

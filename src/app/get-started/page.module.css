@@ -1,0 +1,222 @@
+.container {
+    width: 100%;
+}
+
+/* Hero Section */
+.heroSection {
+    background: linear-gradient(135deg, #061a0f 0%, #0a2e1a 50%, #0f3d21 100%);
+    padding: 5rem 2rem;
+    text-align: center;
+    color: #ffffff;
+}
+
+.heroTitle {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    letter-spacing: -1px;
+}
+
+.heroSubtitle {
+    font-size: 1.25rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Steps Section */
+.stepsSection {
+    padding: 5rem 2rem;
+    background: #f0f5f1;
+}
+
+.sectionTitle {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0a2e1a;
+    margin-bottom: 3rem;
+}
+
+.stepsGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stepCard {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.stepCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.stepNumber {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 1.5rem;
+}
+
+.stepCard h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #0a2e1a;
+    margin-bottom: 0.75rem;
+}
+
+.stepCard p {
+    color: #4a5568;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Contact Section */
+.contactSection {
+    padding: 5rem 2rem;
+    background: #ffffff;
+}
+
+.contactBox {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f8fafc;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.contactBox h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0a2e1a;
+    margin-bottom: 0.5rem;
+}
+
+.contactBox>p {
+    text-align: center;
+    color: #4a5568;
+    margin-bottom: 2rem;
+}
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.formGroup label {
+    font-weight: 600;
+    color: #0a2e1a;
+    font-size: 0.95rem;
+}
+
+.formGroup input,
+.formGroup textarea {
+    padding: 0.875rem 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: #0f3d21;
+    box-shadow: 0 0 0 3px rgba(15, 61, 33, 0.1);
+}
+
+.submitButton {
+    background: linear-gradient(135deg, #0f3d21 0%, #166534 100%);
+    color: #ffffff;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.submitButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(15, 61, 33, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .stepsGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .heroTitle {
+        font-size: 2.25rem;
+    }
+
+    .heroSubtitle {
+        font-size: 1.1rem;
+    }
+
+    .sectionTitle {
+        font-size: 2rem;
+    }
+
+    .contactBox {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .stepsGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .heroSection {
+        padding: 3rem 1.5rem;
+    }
+
+    .heroTitle {
+        font-size: 1.85rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .heroTitle {
+        font-size: 1.6rem;
+    }
+
+    .sectionTitle {
+        font-size: 1.5rem;
+    }
+
+    .contactBox {
+        padding: 1.5rem;
+    }
+}
